@@ -25,6 +25,7 @@ Sister project of **[Comet Tracker](https://github.com/celticwebdesign/Comet-Tra
 - **Real satellites.** The Space Station, Hubble, Tiangong, GPS and geostationary satellites, placed from current tracking data.
 - **Space probes** such as Voyager and James Webb, on their NASA/JPL paths.
 - **Tonight's sky.** Choose your town to see the stars, planets, Moon and satellites above you, and when the Space Station passes over. Your town is kept in your browser only.
+- **Follow my phone.** In Tonight's sky on a phone, the view turns to wherever you point it, with directions to anything you pick from the list.
 - **Time control.** Run time forwards or back and watch everything move.
 
 <img src="docs/images/tonight.jpg" alt="Tonight's sky from London at 05:42, with the International Space Station crossing Hercules and a panel giving the times of the pass" width="900">
