@@ -1,0 +1,5 @@
+.DS_Store
+.claude/
+dist/
+# Which online copy matches this folder; only the weekly refresh on my Mac uses it
+online.json
