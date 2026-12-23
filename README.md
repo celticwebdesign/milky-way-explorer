@@ -4,6 +4,8 @@
 
 **[Open the live site → milky-way-explorer.pages.dev](https://milky-way-explorer.pages.dev)**
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-yellow.svg)](LICENSE)
+
 ### Zoom from the Space Station to the Milky Way and the galaxies beyond, all in one 3D view.
 
 <a href="https://milky-way-explorer.pages.dev"><img src="docs/images/galaxy.jpg" alt="The Milky Way seen from above, with its spiral arms, its bright centre and a marker for the Sun" width="900"></a>
@@ -69,3 +71,7 @@ Satellite brightness is a rough estimate. The place of the Moon and Mars orbiter
 - Constellation data: [d3-celestial](https://github.com/ofrohn/d3-celestial) ([licence](LICENSE-d3-celestial.txt))
 - Star details: SIMBAD, CDS Strasbourg
 - Built with [Three.js](https://threejs.org) and [satellite.js](https://github.com/shashwatak/satellite-js)
+
+## Licence
+
+[MIT](LICENSE) for the code. The constellation data keeps its own licence, in [LICENSE-d3-celestial.txt](LICENSE-d3-celestial.txt).
